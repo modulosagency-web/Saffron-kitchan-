@@ -493,5 +493,68 @@
         "desc": "A refreshing mango smoothie.",
         "img": "Assets/images/foods/mango.jpg",
         "veg": true
+    },
+    {
+        "id": 1796222173021,
+        "name": "Appam",
+        "price": 15,
+        "cat": "breakfast",
+        "desc": "Traditional Kerala-style appam.",
+        "img": "Assets/images/foods/appam.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222177489,
+        "name": "Chapathi",
+        "price": 12,
+        "cat": "breakfast",
+        "desc": "Soft Indian flatbread.",
+        "img": "Assets/images/foods/chapathi.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222182466,
+        "name": "Egg Curry",
+        "price": 40,
+        "cat": "breakfast",
+        "desc": "Kerala-style egg curry.",
+        "img": "Assets/images/foods/egg-curry.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222187451,
+        "name": "Idiyappam",
+        "price": 15,
+        "cat": "breakfast",
+        "desc": "Traditional steamed rice noodle nests.",
+        "img": "Assets/images/foods/idiyappam.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222193182,
+        "name": "Kadala Curry",
+        "price": 40,
+        "cat": "breakfast",
+        "desc": "Kerala-style chickpea curry.",
+        "img": "Assets/images/foods/kadala-curry.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222198461,
+        "name": "Porotta",
+        "price": 15,
+        "cat": "breakfast",
+        "desc": "Kerala-style layered flatbread.",
+        "img": "Assets/images/foods/porotta.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222211906,
+        "name": "Puttu",
+        "price": 40,
+        "cat": "breakfast",
+        "desc": "Traditional Kerala steamed rice cake.",
+        "img": "Assets/images/foods/puttu.jpg",
+        "veg": true
     }
 ]
