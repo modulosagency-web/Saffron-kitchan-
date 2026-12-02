@@ -142,5 +142,14 @@
         "desc": "Crisp, tangy, and refreshing fresh green apple juice served chilled for a zesty fruity boost.",
         "img": "Assets/images/foods/green-apple-juice.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215337858,
+        "name": "Orange juice",
+        "price": 70,
+        "cat": "juices",
+        "desc": "Freshly squeezed sweet and tangy orange juice served chilled with natural citrus goodness.",
+        "img": "Assets/images/foods/orange-juice.jpg",
+        "veg": true
     }
 ]
