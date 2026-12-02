@@ -286,5 +286,113 @@
         "desc": "Perfect balance of sweet and salty fizzy lime soda.",
         "img": "Assets/images/foods/sweet-salt-lime-soda.jpg",
         "veg": true
+    },
+    {
+        "id": 1796219682132,
+        "name": "Avocado Shake",
+        "price": 110,
+        "cat": "shakes & smoothies",
+        "desc": "Thick, velvety avocado milkshake.",
+        "img": "Assets/images/foods/avocado-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219687572,
+        "name": "Butterscotch Shake",
+        "price": 100,
+        "cat": "shakes & smoothies",
+        "desc": "Creamy butterscotch milkshake with praline bits and caramel drizzle.",
+        "img": "Assets/images/foods/butterscotch-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219692326,
+        "name": "Chocolate Shake",
+        "price": 90,
+        "cat": "shakes & smoothies",
+        "desc": "Thick chocolate milkshake topped with chocolate drizzle and shavings.",
+        "img": "Assets/images/foods/chocolate-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219699508,
+        "name": "Cold Coffee",
+        "price": 90,
+        "cat": "shakes & smoothies",
+        "desc": "Frothy café-style cold coffee with a chocolate swirl.",
+        "img": "Assets/images/foods/cold-coffee.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219705175,
+        "name": "Dates Shake",
+        "price": 110,
+        "cat": "shakes & smoothies",
+        "desc": "Creamy dates milkshake topped with chopped dates and almond slivers.",
+        "img": "Assets/images/foods/dates-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219709880,
+        "name": "Dry Fruit Shake",
+        "price": 130,
+        "cat": "shakes & smoothies",
+        "desc": "Creamy dry fruit shake with almonds, cashews, pistachios and figs.",
+        "img": "Assets/images/foods/dry-fruit-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219715906,
+        "name": "KitKat Shake",
+        "price": 110,
+        "cat": "shakes & smoothies",
+        "desc": "Chocolate wafer milkshake topped with chocolate drizzle and wafer pieces.",
+        "img": "Assets/images/foods/kitkat-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219720801,
+        "name": "Mango Shake",
+        "price": 90,
+        "cat": "shakes & smoothies",
+        "desc": "Creamy Alphonso mango milkshake topped with mango cubes.",
+        "img": "Assets/images/foods/mango-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219725180,
+        "name": "Oreo Shake",
+        "price": 110,
+        "cat": "shakes & smoothies",
+        "desc": "Cookies-and-cream milkshake topped with chocolate sandwich cookie crumbs.",
+        "img": "Assets/images/foods/oreo-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219729661,
+        "name": "Sharjah Shake",
+        "price": 80,
+        "cat": "shakes & smoothies",
+        "desc": "Kerala-style banana, Horlicks and Boost shake topped with cashews and chocolate drizzle.",
+        "img": "Assets/images/foods/sharjah-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219733821,
+        "name": "Strawberry Shake",
+        "price": 90,
+        "cat": "shakes & smoothies",
+        "desc": "Creamy strawberry milkshake with fresh strawberries.",
+        "img": "Assets/images/foods/strawberry-shake.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796219737988,
+        "name": "Vanilla Shake",
+        "price": 80,
+        "cat": "shakes & smoothies",
+        "desc": "Creamy vanilla milkshake with vanilla bean specks.",
+        "img": "Assets/images/foods/vanilla-shake.jpg",
+        "veg": true
     }
 ]
