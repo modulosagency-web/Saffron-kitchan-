@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "id": 1796205338441,
+        "name": "MASALA TEA",
+        "price": 20,
+        "cat": "beverages",
+        "desc": "MASALA TEA",
+        "img": "Assets/images/foods/masala-tea.png",
+        "veg": true
+    }
+]
