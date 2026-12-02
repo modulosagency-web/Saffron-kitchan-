@@ -106,5 +106,14 @@
         "desc": "Freshly blended creamy avocado juice with a smooth, rich texture and subtle natural sweetness",
         "img": "Assets/images/foods/avocado.png",
         "veg": true
+    },
+    {
+        "id": 1796214030075,
+        "name": "Chikoo",
+        "price": 90,
+        "cat": "juices",
+        "desc": "Thick, naturally sweet, and creamy sapota (chikoo) juice blended fresh for a rich and wholesome sip.",
+        "img": "Assets/images/foods/chikoo.png",
+        "veg": true
     }
 ]
