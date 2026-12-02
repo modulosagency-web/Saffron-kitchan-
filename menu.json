@@ -273,7 +273,7 @@
         "id": 1796218832692,
         "name": "Pineapple Lime",
         "price": 70,
-        "cat": "juices",
+        "cat": "mojito",
         "desc": "Sweet and tart pineapple juice with a citrus twist.",
         "img": "Assets/images/foods/pineapple-lime.jpg",
         "veg": true
