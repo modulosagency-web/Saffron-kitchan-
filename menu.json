@@ -115,5 +115,14 @@
         "desc": "Thick, naturally sweet, and creamy sapota (chikoo) juice blended fresh for a rich and wholesome sip.",
         "img": "Assets/images/foods/chikoo.png",
         "veg": true
+    },
+    {
+        "id": 1796214217251,
+        "name": "Cucumber juice",
+        "price": 50,
+        "cat": "juices",
+        "desc": "Cool, crisp, and hydrating fresh cucumber juice served chilled for an instant refreshing boost.",
+        "img": "Assets/images/foods/cucumber-juice.png",
+        "veg": true
     }
 ]
