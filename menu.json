@@ -79,5 +79,14 @@
         "desc": "Fresh, hot plain milk served warm for a simple and comforting drink.",
         "img": "Assets/images/foods/milk.png",
         "veg": true
+    },
+    {
+        "id": 1796212574246,
+        "name": "Mint tea",
+        "price": 15,
+        "cat": "beverages",
+        "desc": "Refreshing hot tea infused with fresh mint leaves for a crisp, cooling aroma and soothing taste.",
+        "img": "Assets/images/foods/mint-tea.png",
+        "veg": true
     }
 ]
