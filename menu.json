@@ -309,7 +309,7 @@
         "id": 1796219692326,
         "name": "Chocolate Shake",
         "price": 90,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Thick chocolate milkshake topped with chocolate drizzle and shavings.",
         "img": "Assets/images/foods/chocolate-shake.jpg",
         "veg": true
