@@ -466,5 +466,32 @@
         "desc": "Refreshing watermelon mojito with mint, lime and sparkling soda.",
         "img": "Assets/images/foods/watermelon-mojito.jpg",
         "veg": true
+    },
+    {
+        "id": 1796221907442,
+        "name": "Blueberry",
+        "price": 60,
+        "cat": "shakes",
+        "desc": "A refreshing blueberry smoothie.",
+        "img": "Assets/images/foods/blueberry.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221911921,
+        "name": "Green Apple",
+        "price": 60,
+        "cat": "shakes",
+        "desc": "A refreshing green apple smoothie.",
+        "img": "Assets/images/foods/green-apple.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221916509,
+        "name": "Mango",
+        "price": 60,
+        "cat": "shakes",
+        "desc": "A refreshing mango smoothie.",
+        "img": "Assets/images/foods/mango.jpg",
+        "veg": true
     }
 ]
