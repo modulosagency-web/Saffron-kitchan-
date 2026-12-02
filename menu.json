@@ -363,7 +363,7 @@
         "id": 1796219725180,
         "name": "Oreo Shake",
         "price": 110,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Cookies-and-cream milkshake topped with chocolate sandwich cookie crumbs.",
         "img": "Assets/images/foods/oreo-shake.jpg",
         "veg": true
