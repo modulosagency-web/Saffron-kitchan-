@@ -205,5 +205,14 @@
         "desc": "Zesty, refreshing fresh lime juice served chilled with a crisp citrus tang and cooling finish.",
         "img": "Assets/images/foods/fresh-lime.jpg",
         "veg": true
+    },
+    {
+        "id": 1796216054572,
+        "name": "Fresh lime soda",
+        "price": 25,
+        "cat": "juices",
+        "desc": "Sparkling, tangy, and refreshing soda mixed with fresh lime juice, served chilled for a fizzy lift.",
+        "img": "Assets/images/foods/fresh-lime-soda.jpg",
+        "veg": true
     }
 ]
