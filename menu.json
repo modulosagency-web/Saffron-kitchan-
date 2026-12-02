@@ -214,5 +214,77 @@
         "desc": "Sparkling, tangy, and refreshing soda mixed with fresh lime juice, served chilled for a fizzy lift.",
         "img": "Assets/images/foods/fresh-lime-soda.jpg",
         "veg": true
+    },
+    {
+        "id": 1796218804699,
+        "name": "Blue Lime",
+        "price": 50,
+        "cat": "juices",
+        "desc": "Vibrant and refreshing blue curacao lime cooler.",
+        "img": "Assets/images/foods/blue-lime.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218809346,
+        "name": "Ginger Lime",
+        "price": 40,
+        "cat": "juices",
+        "desc": "Zesty lime with a spicy ginger kick.",
+        "img": "Assets/images/foods/ginger-lime.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218813812,
+        "name": "Grape Lime",
+        "price": 60,
+        "cat": "juices",
+        "desc": "Refreshing grape juice blended with fresh lime.",
+        "img": "Assets/images/foods/grape-lime.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218818125,
+        "name": "Masala Lime Soda",
+        "price": 35,
+        "cat": "juices",
+        "desc": "Fizzy lime soda with a traditional Indian masala twist.",
+        "img": "Assets/images/foods/masala-lime-soda.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218822938,
+        "name": "Mint Lime",
+        "price": 30,
+        "cat": "juices",
+        "desc": "Classic mint and lime cooler.",
+        "img": "Assets/images/foods/mint-lime.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218827867,
+        "name": "Passion Fruit Lime",
+        "price": 60,
+        "cat": "juices",
+        "desc": "Exotic passion fruit twist with tangy lime.",
+        "img": "Assets/images/foods/passion-fruit-lime.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218832692,
+        "name": "Pineapple Lime",
+        "price": 70,
+        "cat": "juices",
+        "desc": "Sweet and tart pineapple juice with a citrus twist.",
+        "img": "Assets/images/foods/pineapple-lime.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796218837506,
+        "name": "Sweet & Salt Lime Soda",
+        "price": 25,
+        "cat": "juices",
+        "desc": "Perfect balance of sweet and salty fizzy lime soda.",
+        "img": "Assets/images/foods/sweet-salt-lime-soda.jpg",
+        "veg": true
     }
 ]
