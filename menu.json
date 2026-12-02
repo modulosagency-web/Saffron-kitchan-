@@ -88,5 +88,14 @@
         "desc": "Refreshing hot tea infused with fresh mint leaves for a crisp, cooling aroma and soothing taste.",
         "img": "Assets/images/foods/mint-tea.png",
         "veg": true
+    },
+    {
+        "id": 1796213038761,
+        "name": "Tea",
+        "price": 15,
+        "cat": "beverages",
+        "desc": "Classic Indian milk tea brewed fresh with rich tea leaves and milk for a warm, comforting everyday cup.",
+        "img": "Assets/images/foods/tea.png",
+        "veg": true
     }
 ]
