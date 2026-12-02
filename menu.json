@@ -390,7 +390,7 @@
         "id": 1796219737988,
         "name": "Vanilla Shake",
         "price": 80,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Creamy vanilla milkshake with vanilla bean specks.",
         "img": "Assets/images/foods/vanilla-shake.jpg",
         "veg": true
