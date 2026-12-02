@@ -160,5 +160,14 @@
         "desc": "Smooth, velvety fresh papaya juice blended with naturally sweet ripe fruit for a wholesome sip.",
         "img": "Assets/images/foods/papaya-juice.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215550617,
+        "name": "Pineapple",
+        "price": 70,
+        "cat": "juices",
+        "desc": "Tropical, sweet-tart fresh pineapple juice served chilled for a bright and refreshing drink.",
+        "img": "Assets/images/foods/pineapple.jpg",
+        "veg": true
     }
 ]
