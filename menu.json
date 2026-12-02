@@ -16,5 +16,14 @@
         "desc": "Freshly brewed rich and aromatic hot black coffee, served strong for an instant refreshing boost.",
         "img": "Assets/images/foods/black-coffee.png",
         "veg": true
+    },
+    {
+        "id": 1796207532797,
+        "name": "Black Tea",
+        "price": 12,
+        "cat": "beverages",
+        "desc": "Aromatic and soothing freshly brewed hot black tea, lightly sweetened for a classic refreshing",
+        "img": "Assets/images/foods/black-tea.png",
+        "veg": true
     }
 ]
