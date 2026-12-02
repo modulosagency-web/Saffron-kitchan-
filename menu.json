@@ -151,5 +151,14 @@
         "desc": "Freshly squeezed sweet and tangy orange juice served chilled with natural citrus goodness.",
         "img": "Assets/images/foods/orange-juice.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215420831,
+        "name": "Papaya juice",
+        "price": 80,
+        "cat": "juices",
+        "desc": "Smooth, velvety fresh papaya juice blended with naturally sweet ripe fruit for a wholesome sip.",
+        "img": "Assets/images/foods/papaya-juice.jpg",
+        "veg": true
     }
 ]
