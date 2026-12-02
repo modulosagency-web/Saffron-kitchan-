@@ -43,5 +43,14 @@
         "desc": "Freshly brewed, aromatic hot coffee blended with frothy milk for a smooth and comforting cup.",
         "img": "Assets/images/foods/coffee.png",
         "veg": true
+    },
+    {
+        "id": 1796210346210,
+        "name": "Ginger Milk Tea",
+        "price": 20,
+        "cat": "beverages",
+        "desc": "Freshly brewed hot milk tea infused with crushed aromatic ginger for a soothing and invigorating cup.",
+        "img": "Assets/images/foods/ginger-milk-tea.png",
+        "veg": true
     }
 ]
