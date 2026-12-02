@@ -394,5 +394,77 @@
         "desc": "Creamy vanilla milkshake with vanilla bean specks.",
         "img": "Assets/images/foods/vanilla-shake.jpg",
         "veg": true
+    },
+    {
+        "id": 1796221476485,
+        "name": "Blue Curacao Mojito",
+        "price": 80,
+        "cat": "mojito",
+        "desc": "Vibrant blue curacao mojito with mint, lime and sparkling bubbles.",
+        "img": "Assets/images/foods/blue-curacao-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221483123,
+        "name": "Green Apple Mojito",
+        "price": 80,
+        "cat": "mojito",
+        "desc": "Crisp green apple mojito with mint and sparkling soda.",
+        "img": "Assets/images/foods/green-apple-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221487699,
+        "name": "Mango Mojito",
+        "price": 80,
+        "cat": "mojito",
+        "desc": "Tropical mango mojito with mint, lime and sparkling soda.",
+        "img": "Assets/images/foods/mango-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221492056,
+        "name": "Passion Fruit Mojito",
+        "price": 90,
+        "cat": "mojito",
+        "desc": "Golden passion fruit mojito with mint and sparkling bubbles.",
+        "img": "Assets/images/foods/passion-fruit-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221496419,
+        "name": "Peach Ice Tea Mojito",
+        "price": 80,
+        "cat": "mojito",
+        "desc": "Sparkling peach ice tea mojito with fresh mint and peach slices.",
+        "img": "Assets/images/foods/peach-ice-tea-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221501187,
+        "name": "Strawberry Mojito",
+        "price": 80,
+        "cat": "mojito",
+        "desc": "Strawberry mojito with fresh mint, lime and sparkling soda.",
+        "img": "Assets/images/foods/strawberry-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221505364,
+        "name": "Virgin Mint Mojito",
+        "price": 70,
+        "cat": "mojito",
+        "desc": "Sparkling virgin mojito with fresh mint, lime and crushed ice.",
+        "img": "Assets/images/foods/virgin-mint-mojito.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796221509933,
+        "name": "Watermelon Mojito",
+        "price": 80,
+        "cat": "mojito",
+        "desc": "Refreshing watermelon mojito with mint, lime and sparkling soda.",
+        "img": "Assets/images/foods/watermelon-mojito.jpg",
+        "veg": true
     }
 ]
