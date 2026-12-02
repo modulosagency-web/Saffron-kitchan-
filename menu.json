@@ -592,5 +592,104 @@
         "desc": "A traditional Kerala meal served on a banana leaf.",
         "img": "Assets/images/foods/ilayil-oonu.jpg",
         "veg": true
+    },
+    {
+        "id": 1796223086780,
+        "name": "Beef Fry",
+        "price": 180,
+        "cat": "dinner",
+        "desc": "Kerala-style beef fry.",
+        "img": "Assets/images/foods/beef-fry.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223091104,
+        "name": "Beef Roast",
+        "price": 170,
+        "cat": "dinner",
+        "desc": "Kerala-style beef roast.",
+        "img": "Assets/images/foods/beef-roast.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223095824,
+        "name": "Chicken 65",
+        "price": 180,
+        "cat": "dinner",
+        "desc": "Spiced fried chicken.",
+        "img": "Assets/images/foods/chicken-65.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223100688,
+        "name": "Chicken Fried Rice",
+        "price": 170,
+        "cat": "dinner",
+        "desc": "Fried rice with chicken.",
+        "img": "Assets/images/foods/chicken-fried-rice.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223105335,
+        "name": "Chicken Varutharacha Curry",
+        "price": 180,
+        "cat": "dinner",
+        "desc": "Kerala-style chicken curry with roasted coconut.",
+        "img": "Assets/images/foods/chicken-varutharacha-curry.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223109938,
+        "name": "Egg Fried Rice",
+        "price": 150,
+        "cat": "dinner",
+        "desc": "Fried rice with egg.",
+        "img": "Assets/images/foods/egg-fried-rice.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223115268,
+        "name": "Fish Curry",
+        "price": 140,
+        "cat": "dinner",
+        "desc": "Kerala-style fish curry.",
+        "img": "Assets/images/foods/fish-curry.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223120855,
+        "name": "Ghee Rice",
+        "price": 100,
+        "cat": "dinner",
+        "desc": "Fragrant rice prepared with ghee.",
+        "img": "Assets/images/foods/ghee-rice.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223126937,
+        "name": "Pepper Chicken Roast",
+        "price": 180,
+        "cat": "dinner",
+        "desc": "Chicken roast seasoned with pepper.",
+        "img": "Assets/images/foods/pepper-chicken-roast.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223131232,
+        "name": "Veg Fried Rice",
+        "price": 140,
+        "cat": "dinner",
+        "desc": "Fried rice with vegetables.",
+        "img": "Assets/images/foods/veg-fried-rice.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796223135754,
+        "name": "Veg Kuruma",
+        "price": 40,
+        "cat": "dinner",
+        "desc": "A comforting vegetable kuruma.",
+        "img": "Assets/images/foods/veg-kuruma.jpg",
+        "veg": true
     }
 ]
