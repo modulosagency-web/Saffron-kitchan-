@@ -7,5 +7,14 @@
         "desc": "MASALA TEA",
         "img": "Assets/images/foods/masala-tea.png",
         "veg": true
+    },
+    {
+        "id": 1796206667451,
+        "name": "Black Coffee",
+        "price": 12,
+        "cat": "beverages",
+        "desc": "Freshly brewed rich and aromatic hot black coffee, served strong for an instant refreshing boost.",
+        "img": "Assets/images/foods/black-coffee.png",
+        "veg": true
     }
 ]
