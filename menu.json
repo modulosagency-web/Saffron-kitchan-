@@ -318,7 +318,7 @@
         "id": 1796219699508,
         "name": "Cold Coffee",
         "price": 90,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Frothy café-style cold coffee with a chocolate swirl.",
         "img": "Assets/images/foods/cold-coffee.jpg",
         "veg": true
