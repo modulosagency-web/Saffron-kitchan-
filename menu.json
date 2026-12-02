@@ -34,5 +34,14 @@
         "desc": "Warm, malted chocolate milk drink blended smooth for an energizing and comforting sip.",
         "img": "Assets/images/foods/boost.png",
         "veg": true
+    },
+    {
+        "id": 1796210151146,
+        "name": "Coffee",
+        "price": 20,
+        "cat": "beverages",
+        "desc": "Freshly brewed, aromatic hot coffee blended with frothy milk for a smooth and comforting cup.",
+        "img": "Assets/images/foods/coffee.png",
+        "veg": true
     }
 ]
