@@ -196,5 +196,14 @@
         "desc": "Crisp, cooling, and hydrating fresh watermelon juice served chilled for instant refreshment.",
         "img": "Assets/images/foods/watermelon.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215972829,
+        "name": "Fresh lime",
+        "price": 30,
+        "cat": "juices",
+        "desc": "Zesty, refreshing fresh lime juice served chilled with a crisp citrus tang and cooling finish.",
+        "img": "Assets/images/foods/fresh-lime.jpg",
+        "veg": true
     }
 ]
