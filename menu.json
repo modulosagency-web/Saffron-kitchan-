@@ -237,7 +237,7 @@
         "id": 1796218813812,
         "name": "Grape Lime",
         "price": 60,
-        "cat": "mojito",
+        "cat": "juices",
         "desc": "Refreshing grape juice blended with fresh lime.",
         "img": "Assets/images/foods/grape-lime.jpg",
         "veg": true
