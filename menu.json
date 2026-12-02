@@ -187,5 +187,14 @@
         "desc": "Fragrant, lightly sweet fresh muskmelon (shamam) juice blended chilled for a smooth summer refresher.",
         "img": "Assets/images/foods/shamam.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215843533,
+        "name": "Watermelon",
+        "price": 60,
+        "cat": "juices",
+        "desc": "Crisp, cooling, and hydrating fresh watermelon juice served chilled for instant refreshment.",
+        "img": "Assets/images/foods/watermelon.jpg",
+        "veg": true
     }
 ]
