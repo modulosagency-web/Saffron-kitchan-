@@ -354,7 +354,7 @@
         "id": 1796219720801,
         "name": "Mango Shake",
         "price": 90,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Creamy Alphonso mango milkshake topped with mango cubes.",
         "img": "Assets/images/foods/mango-shake.jpg",
         "veg": true
