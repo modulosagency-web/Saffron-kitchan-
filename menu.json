@@ -178,5 +178,14 @@
         "desc": "Rich, ruby-red fresh pomegranate juice served chilled with a crisp sweet-tart fruit flavor.",
         "img": "Assets/images/foods/pomegranate.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215776736,
+        "name": "Shamam",
+        "price": 80,
+        "cat": "juices",
+        "desc": "Fragrant, lightly sweet fresh muskmelon (shamam) juice blended chilled for a smooth summer refresher.",
+        "img": "Assets/images/foods/shamam.jpg",
+        "veg": true
     }
 ]
