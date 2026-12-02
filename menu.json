@@ -70,5 +70,14 @@
         "desc": "Creamy, warm malted milk drink served hot for a smooth, comforting, and nourishing sip.",
         "img": "Assets/images/foods/horlicks.png",
         "veg": true
+    },
+    {
+        "id": 1796212383102,
+        "name": "Milk",
+        "price": 20,
+        "cat": "beverages",
+        "desc": "Fresh, hot plain milk served warm for a simple and comforting drink.",
+        "img": "Assets/images/foods/milk.png",
+        "veg": true
     }
 ]
