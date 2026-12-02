@@ -246,7 +246,7 @@
         "id": 1796218818125,
         "name": "Masala Lime Soda",
         "price": 35,
-        "cat": "juices",
+        "cat": "mojito",
         "desc": "Fizzy lime soda with a traditional Indian masala twist.",
         "img": "Assets/images/foods/masala-lime-soda.jpg",
         "veg": true
