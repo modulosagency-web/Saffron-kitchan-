@@ -61,14 +61,5 @@
         "desc": "Refreshing hot black tea infused with a zesty squeeze of fresh lemon, served hot",
         "img": "Assets/images/foods/lemon-tea.png",
         "veg": true
-    },
-    {
-        "id": 1796211975987,
-        "name": "Horlicks",
-        "price": 25,
-        "cat": "beverages",
-        "desc": "Creamy, warm malted milk drink served hot for a smooth, comforting, and nourishing sip.",
-        "img": "Assets/images/foods/horlicks.png",
-        "veg": true
     }
 ]
