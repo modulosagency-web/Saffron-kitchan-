@@ -124,5 +124,14 @@
         "desc": "Cool, crisp, and hydrating fresh cucumber juice served chilled for an instant refreshing boost.",
         "img": "Assets/images/foods/cucumber-juice.png",
         "veg": true
+    },
+    {
+        "id": 1796214426883,
+        "name": "Dragon fruit juice",
+        "price": 120,
+        "cat": "juices",
+        "desc": "Vibrant, refreshing fresh dragon fruit juice blended chilled with a mildly sweet, exotic flavor and natural fruity richness.",
+        "img": "Assets/images/foods/dragon-fruit-juice.png",
+        "veg": true
     }
 ]
