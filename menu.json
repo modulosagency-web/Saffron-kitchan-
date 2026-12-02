@@ -300,7 +300,7 @@
         "id": 1796219687572,
         "name": "Butterscotch Shake",
         "price": 100,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Creamy butterscotch milkshake with praline bits and caramel drizzle.",
         "img": "Assets/images/foods/butterscotch-shake.jpg",
         "veg": true
