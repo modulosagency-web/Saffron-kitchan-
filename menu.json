@@ -381,7 +381,7 @@
         "id": 1796219733821,
         "name": "Strawberry Shake",
         "price": 90,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Creamy strawberry milkshake with fresh strawberries.",
         "img": "Assets/images/foods/strawberry-shake.jpg",
         "veg": true
