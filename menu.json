@@ -336,7 +336,7 @@
         "id": 1796219709880,
         "name": "Dry Fruit Shake",
         "price": 130,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Creamy dry fruit shake with almonds, cashews, pistachios and figs.",
         "img": "Assets/images/foods/dry-fruit-shake.jpg",
         "veg": true
