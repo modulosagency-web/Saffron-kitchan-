@@ -97,5 +97,14 @@
         "desc": "Classic Indian milk tea brewed fresh with rich tea leaves and milk for a warm, comforting everyday cup.",
         "img": "Assets/images/foods/tea.png",
         "veg": true
+    },
+    {
+        "id": 1796213882262,
+        "name": "Avocado",
+        "price": 80,
+        "cat": "juices",
+        "desc": "Freshly blended creamy avocado juice with a smooth, rich texture and subtle natural sweetness",
+        "img": "Assets/images/foods/avocado.png",
+        "veg": true
     }
 ]
