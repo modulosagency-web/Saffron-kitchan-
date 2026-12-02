@@ -345,7 +345,7 @@
         "id": 1796219715906,
         "name": "KitKat Shake",
         "price": 110,
-        "cat": "shakes & smoothies",
+        "cat": "shakes",
         "desc": "Chocolate wafer milkshake topped with chocolate drizzle and wafer pieces.",
         "img": "Assets/images/foods/kitkat-shake.jpg",
         "veg": true
