@@ -556,5 +556,41 @@
         "desc": "Traditional Kerala steamed rice cake.",
         "img": "Assets/images/foods/puttu.jpg",
         "veg": true
+    },
+    {
+        "id": 1796222719895,
+        "name": "Chicken Biryani",
+        "price": 180,
+        "cat": "lunch",
+        "desc": "A fragrant rice dish with chicken and spices.",
+        "img": "Assets/images/foods/chicken-biryani.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222724380,
+        "name": "Egg Biryani",
+        "price": 120,
+        "cat": "lunch",
+        "desc": "A fragrant rice dish with egg and spices.",
+        "img": "Assets/images/foods/egg-biryani.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222729339,
+        "name": "Fish Curry Meals",
+        "price": 150,
+        "cat": "lunch",
+        "desc": "A Kerala-style meal with fish curry.",
+        "img": "Assets/images/foods/fish-curry-meals.jpg",
+        "veg": true
+    },
+    {
+        "id": 1796222735400,
+        "name": "Ilayil Oonu",
+        "price": 90,
+        "cat": "lunch",
+        "desc": "A traditional Kerala meal served on a banana leaf.",
+        "img": "Assets/images/foods/ilayil-oonu.jpg",
+        "veg": true
     }
 ]
