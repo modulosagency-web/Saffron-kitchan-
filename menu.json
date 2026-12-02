@@ -133,5 +133,14 @@
         "desc": "Vibrant, refreshing fresh dragon fruit juice blended chilled with a mildly sweet, exotic flavor and natural fruity richness.",
         "img": "Assets/images/foods/dragon-fruit-juice.png",
         "veg": true
+    },
+    {
+        "id": 1796215280392,
+        "name": "Green apple Juice",
+        "price": 120,
+        "cat": "juices",
+        "desc": "Crisp, tangy, and refreshing fresh green apple juice served chilled for a zesty fruity boost.",
+        "img": "Assets/images/foods/green-apple-juice.jpg",
+        "veg": true
     }
 ]
