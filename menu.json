@@ -169,5 +169,14 @@
         "desc": "Tropical, sweet-tart fresh pineapple juice served chilled for a bright and refreshing drink.",
         "img": "Assets/images/foods/pineapple.jpg",
         "veg": true
+    },
+    {
+        "id": 1796215626603,
+        "name": "Pomegranate",
+        "price": 120,
+        "cat": "juices",
+        "desc": "Rich, ruby-red fresh pomegranate juice served chilled with a crisp sweet-tart fruit flavor.",
+        "img": "Assets/images/foods/pomegranate.jpg",
+        "veg": true
     }
 ]
